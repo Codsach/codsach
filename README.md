@@ -1,32 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12&height=140&section=header&text=Sachin%20R.&fontSize=46&fontColor=f0e6c8&fontAlignY=55&desc=Full-Stack%20Developer%20%C2%B7%20MCA%20Candidate%20%C2%B7%20Mysore%2C%20India&descAlignY=78&descSize=13&descColor=b0a090&animation=twinkling"/>
+<img src="./header.svg" width="100%" alt="Sachin R. — Full-Stack Developer · MCA Graduate · Mysore, India"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1500&color=FF6B35&center=true&vCenter=true&width=760&height=40&lines=Full-Stack+Developer+%7C+Next.js+%C2%B7+Python;Building+production-grade+web+platforms;AI-integrated+%26+blockchain-verified+systems;Open+to+Software+%26+Full+Stack+Developer+roles+%E2%80%94+2026" alt="Typing SVG"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/%E2%97%8F%20Open%20to%20Work-ff6b35?style=flat-square&labelColor=0c0d10" alt="Open to Work"/>&ensp;<img src="https://img.shields.io/badge/Full--Stack%20Development-f2efe8?style=flat-square&labelColor=0c0d10" alt="Full-Stack Development"/>&ensp;<img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3%20Mysore%2C%20India-8a8f9c?style=flat-square&labelColor=0c0d10" alt="Mysore, India"/>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0d10,50:ff6b35,100:0c0d10&height=2" width="100%" alt=""/>
+
+<h3 align="center">── 01 · ᴘʀᴏꜰɪʟᴇ ──</h3>
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=13&duration=3000&pause=1400&color=C8A96E&center=true&vCenter=true&width=680&lines=Full-Stack+Developer+%7C+Next.js+%C2%B7+Python;Building+production-grade+web+platforms;AI-integrated+%26+blockchain-verified+systems;Open+to+Software+%26+Full+Stack+Developer+roles+%E2%80%94+2026" alt="Typing SVG"/>
-
-</div>
-
-<div align="center">
-
-&nbsp;
-
-![Status](https://img.shields.io/badge/%E2%97%8F%20Open%20to%20Work-C8A96E?style=flat-square&labelColor=1a1612&color=C8A96E&logoColor=white)&ensp;![Focus](https://img.shields.io/badge/Full--Stack%20Development-8b7355?style=flat-square&labelColor=1a1612)&ensp;![Location](https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3%20Mysore%2C%20India-6b5e4e?style=flat-square&labelColor=1a1612)
-
-</div>
-
----
-
-<table width="100%">
+<table>
 <tr>
-<td width="50%" valign="top">
+<td>
 
-### 〔 01 〕&ensp;Profile
-
-```
+```text
 Name      ·  Sachin R.
 Degree    ·  MCA — Master of Computer Applications
 Location  ·  Mysore, Karnataka, India
@@ -36,121 +29,216 @@ Year      ·  2026 Graduate
 ```
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
+</div>
 
-### 〔 02 〕&ensp;What I Build
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0d10,50:ff6b35,100:0c0d10&height=2" width="100%" alt=""/>
 
-```
-◈  Full-Stack Web Applications — Next.js, TypeScript
-◈  Backend Services & APIs — Python, FastAPI, Node.js
-◈  AI-Integrated Platforms — Genkit, Gemini API
-◈  Blockchain-Verified Systems — Solidity, Web3
-```
+<h3 align="center">── 02 · ᴡʜᴀᴛ ɪ ʙᴜɪʟᴅ ──</h3>
 
+<div align="center">
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+<h2>◐</h2>
+<b>Full-Stack Web Applications</b>
+<br/><br/>
+<img src="https://img.shields.io/badge/Next.js-1c1e26?style=flat-square&logo=nextdotjs&logoColor=ff6b35" alt="Next.js"/>
+<img src="https://img.shields.io/badge/TypeScript-1c1e26?style=flat-square&logo=typescript&logoColor=ff6b35" alt="TypeScript"/>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<h2>◑</h2>
+<b>Backend Services &amp; APIs</b>
+<br/><br/>
+<img src="https://img.shields.io/badge/Python-1c1e26?style=flat-square&logo=python&logoColor=ff6b35" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-1c1e26?style=flat-square&logo=fastapi&logoColor=ff6b35" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Node.js-1c1e26?style=flat-square&logo=nodedotjs&logoColor=ff6b35" alt="Node.js"/>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h2>◒</h2>
+<b>AI-Integrated Platforms</b>
+<br/><br/>
+<img src="https://img.shields.io/badge/Genkit-1c1e26?style=flat-square&logo=google&logoColor=ff6b35" alt="Genkit"/>
+<img src="https://img.shields.io/badge/Gemini%20API-1c1e26?style=flat-square&logo=googlegemini&logoColor=ff6b35" alt="Gemini API"/>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<h2>◓</h2>
+<b>Blockchain-Verified Systems</b>
+<br/><br/>
+<img src="https://img.shields.io/badge/Solidity-1c1e26?style=flat-square&logo=solidity&logoColor=ff6b35" alt="Solidity"/>
+<img src="https://img.shields.io/badge/Web3-1c1e26?style=flat-square&logo=web3dotjs&logoColor=ff6b35" alt="Web3"/>
+<br/><br/>
 </td>
 </tr>
 </table>
+</div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0d10,50:ff6b35,100:0c0d10&height=2" width="100%" alt=""/>
 
-### 〔 03 〕&ensp;Technology Stack
+<h3 align="center">── 03 · ᴛᴇᴄʜɴᴏʟᴏɢʏ ꜱᴛᴀᴄᴋ ──</h3>
 
 <div align="center">
 
 | Layer | Technologies |
-|:--|:--|
-| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js) ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb) ![TypeScript](https://img.shields.io/badge/TypeScript-1a2a4a?style=flat-square&logo=typescript&logoColor=3b82f6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0f2537?style=flat-square&logo=tailwindcss&logoColor=38bdf8) ![ShadCN](https://img.shields.io/badge/ShadCN_UI-18181b?style=flat-square&logo=shadcnui) |
-| **Backend** | ![Python](https://img.shields.io/badge/Python-1a1f1a?style=flat-square&logo=python&logoColor=f7c948) ![FastAPI](https://img.shields.io/badge/FastAPI-0d1f14?style=flat-square&logo=fastapi&logoColor=00c896) ![Node.js](https://img.shields.io/badge/Node.js-0f2010?style=flat-square&logo=node.js&logoColor=4ade80) |
-| **Database & Cloud** | ![MongoDB](https://img.shields.io/badge/MongoDB-0f1f10?style=flat-square&logo=mongodb&logoColor=4ade80) ![Firebase](https://img.shields.io/badge/Firebase-1a1200?style=flat-square&logo=firebase&logoColor=f59e0b) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel) |
-| **Blockchain & AI** | ![Solidity](https://img.shields.io/badge/Solidity-1a1625?style=flat-square&logo=solidity&logoColor=818cf8) ![Web3.js](https://img.shields.io/badge/Web3.js-111827?style=flat-square&logo=web3.js&logoColor=f59e0b) ![Genkit](https://img.shields.io/badge/Genkit_AI-1a1612?style=flat-square&logo=google&logoColor=C8A96E) |
-| **Tools & Systems** | ![Linux](https://img.shields.io/badge/Linux-1a1a10?style=flat-square&logo=linux&logoColor=fbbf24) ![Git](https://img.shields.io/badge/Git-1a0f0f?style=flat-square&logo=git&logoColor=f87171) |
+|:-:|:-:|
+| **Languages** | <img src="https://img.shields.io/badge/TypeScript-1c1e26?style=flat-square&logo=typescript&logoColor=ff6b35" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-1c1e26?style=flat-square&logo=javascript&logoColor=ff6b35" alt="JavaScript"/> <img src="https://img.shields.io/badge/Python-1c1e26?style=flat-square&logo=python&logoColor=ff6b35" alt="Python"/> <img src="https://img.shields.io/badge/Java-1c1e26?style=flat-square&logo=openjdk&logoColor=ff6b35" alt="Java"/> <img src="https://img.shields.io/badge/SQL-1c1e26?style=flat-square" alt="SQL"/> |
+| **Frontend** | <img src="https://img.shields.io/badge/Next.js-1c1e26?style=flat-square&logo=nextdotjs&logoColor=ff6b35" alt="Next.js"/> <img src="https://img.shields.io/badge/React-1c1e26?style=flat-square&logo=react&logoColor=ff6b35" alt="React"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-1c1e26?style=flat-square&logo=tailwindcss&logoColor=ff6b35" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/ShadCN%20UI-1c1e26?style=flat-square&logo=shadcnui&logoColor=ff6b35" alt="ShadCN UI"/> |
+| **Backend** | <img src="https://img.shields.io/badge/Node.js-1c1e26?style=flat-square&logo=nodedotjs&logoColor=ff6b35" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-1c1e26?style=flat-square&logo=express&logoColor=ff6b35" alt="Express"/> <img src="https://img.shields.io/badge/FastAPI-1c1e26?style=flat-square&logo=fastapi&logoColor=ff6b35" alt="FastAPI"/> <img src="https://img.shields.io/badge/REST%20APIs-1c1e26?style=flat-square" alt="REST APIs"/> <img src="https://img.shields.io/badge/Prisma%20ORM-1c1e26?style=flat-square&logo=prisma&logoColor=ff6b35" alt="Prisma ORM"/> <img src="https://img.shields.io/badge/JWT%20Auth-1c1e26?style=flat-square&logo=jsonwebtokens&logoColor=ff6b35" alt="JWT Auth"/> |
+| **Database & Cloud** | <img src="https://img.shields.io/badge/PostgreSQL-1c1e26?style=flat-square&logo=postgresql&logoColor=ff6b35" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-1c1e26?style=flat-square&logo=mongodb&logoColor=ff6b35" alt="MongoDB"/> <img src="https://img.shields.io/badge/Firebase-1c1e26?style=flat-square&logo=firebase&logoColor=ff6b35" alt="Firebase"/> <img src="https://img.shields.io/badge/Cloudflare%20R2-1c1e26?style=flat-square&logo=cloudflare&logoColor=ff6b35" alt="Cloudflare R2"/> <img src="https://img.shields.io/badge/Vercel-1c1e26?style=flat-square&logo=vercel&logoColor=ff6b35" alt="Vercel"/> |
+| **Blockchain & AI** | <img src="https://img.shields.io/badge/Solidity-1c1e26?style=flat-square&logo=solidity&logoColor=ff6b35" alt="Solidity"/> <img src="https://img.shields.io/badge/Ethers.js-1c1e26?style=flat-square&logo=ethereum&logoColor=ff6b35" alt="Ethers.js"/> <img src="https://img.shields.io/badge/Web3.js-1c1e26?style=flat-square&logo=web3dotjs&logoColor=ff6b35" alt="Web3.js"/> <img src="https://img.shields.io/badge/IPFS-1c1e26?style=flat-square&logo=ipfs&logoColor=ff6b35" alt="IPFS"/> <img src="https://img.shields.io/badge/Genkit%20AI-1c1e26?style=flat-square&logo=google&logoColor=ff6b35" alt="Genkit AI"/> <img src="https://img.shields.io/badge/Gemini%20API-1c1e26?style=flat-square&logo=googlegemini&logoColor=ff6b35" alt="Gemini API"/> |
+| **Tools & Systems** | <img src="https://img.shields.io/badge/Git-1c1e26?style=flat-square&logo=git&logoColor=ff6b35" alt="Git"/> <img src="https://img.shields.io/badge/GitHub%20Actions-1c1e26?style=flat-square&logo=githubactions&logoColor=ff6b35" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/CI%2FCD-1c1e26?style=flat-square" alt="CI/CD"/> <img src="https://img.shields.io/badge/Docker-1c1e26?style=flat-square&logo=docker&logoColor=ff6b35" alt="Docker"/> <img src="https://img.shields.io/badge/Linux-1c1e26?style=flat-square&logo=linux&logoColor=ff6b35" alt="Linux"/> |
+| **Core Concepts** | <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-1c1e26?style=flat-square" alt="Data Structures & Algorithms"/> <img src="https://img.shields.io/badge/OOP-1c1e26?style=flat-square" alt="OOP"/> <img src="https://img.shields.io/badge/DBMS-1c1e26?style=flat-square" alt="DBMS"/> <img src="https://img.shields.io/badge/Operating%20Systems-1c1e26?style=flat-square" alt="Operating Systems"/> <img src="https://img.shields.io/badge/Computer%20Networks-1c1e26?style=flat-square" alt="Computer Networks"/> |
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0d10,50:ff6b35,100:0c0d10&height=2" width="100%" alt=""/>
 
-### 〔 04 〕&ensp;Experience
+<h3 align="center">── 04 · ᴇxᴘᴇʀɪᴇɴᴄᴇ ──</h3>
 
-<table width="100%">
+<div align="center">
+<table width="85%">
 <tr>
-<td width="100%" valign="top">
-
-**Full Stack Developer Intern — Growify India** &ensp;`Remote`
-
+<td align="center">
+<br/>
+<b>Full Stack Developer Intern — Growify India</b>
+<br/><br/>
+<img src="https://img.shields.io/badge/Remote-ff6b35?style=flat-square&labelColor=0c0d10" alt="Remote"/>
+<img src="https://img.shields.io/badge/Apr%202026%20%E2%80%94%20Jun%202026-f2efe8?style=flat-square&labelColor=0c0d10" alt="Apr 2026 – Jun 2026"/>
+<br/><br/>
 Built a multi-tenant school management platform, working across the full stack from data modeling to UI delivery.
-
+<br/><br/>
+<img src="https://img.shields.io/badge/modules-7%2B-ff6b35?style=flat-square&labelColor=1c1e26" alt="modules 7+"/> <img src="https://img.shields.io/badge/commits-120-ff6b35?style=flat-square&labelColor=1c1e26" alt="commits 120"/> <img src="https://img.shields.io/badge/lines-110K%2B-ff6b35?style=flat-square&labelColor=1c1e26" alt="lines 110K+"/> <img src="https://img.shields.io/badge/team-7%20engineers-ff6b35?style=flat-square&labelColor=1c1e26" alt="team 7 engineers"/>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+▸&ensp;Engineered 7+ full-stack modules (inventory, live-class scheduling, teacher performance, reporting) as a core contributor on a 7-engineer team building a multi-tenant school-management SaaS (Next.js, Express, Prisma ORM, PostgreSQL).<br/><br/>
+▸&ensp;Authored 120 commits (~15% of ~786 total) and 110K+ lines, building a transaction-safe inventory system with soft-delete architecture and an 8-report analytics engine with Vitest-tested Excel/PDF export pipelines.<br/><br/>
+▸&ensp;Developed a cloud-integrated certificate issuance pipeline (Cloudflare R2, S3 API) with sequential numbering and bulk generation, plus a live-class API for 4 user roles with conflict detection and UTC-safe attendance reporting.
+<br/><br/>
+<div align="center">
+<img src="https://img.shields.io/badge/Next.js-1c1e26?style=flat-square&logo=nextdotjs&logoColor=ff6b35" alt="Next.js"/> <img src="https://img.shields.io/badge/Express-1c1e26?style=flat-square&logo=express&logoColor=ff6b35" alt="Express"/> <img src="https://img.shields.io/badge/Prisma%20ORM-1c1e26?style=flat-square&logo=prisma&logoColor=ff6b35" alt="Prisma ORM"/> <img src="https://img.shields.io/badge/PostgreSQL-1c1e26?style=flat-square&logo=postgresql&logoColor=ff6b35" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Cloudflare%20R2-1c1e26?style=flat-square&logo=cloudflare&logoColor=ff6b35" alt="Cloudflare R2"/> <img src="https://img.shields.io/badge/Vitest-1c1e26?style=flat-square&logo=vitest&logoColor=ff6b35" alt="Vitest"/>
+</div>
+<br/>
 </td>
 </tr>
 </table>
+</div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0d10,50:ff6b35,100:0c0d10&height=2" width="100%" alt=""/>
 
-### 〔 05 〕&ensp;Selected Projects
+<h3 align="center">── 05 · ꜱᴇʟᴇᴄᴛᴇᴅ ᴘʀᴏᴊᴇᴄᴛꜱ ──</h3>
 
+<div align="center">
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-**[ProofChain](https://github.com/Codsach/proofchain)** &ensp;`MCA Capstone`
-
+<td width="50%" align="center" valign="top">
+<br/>
+<b><a href="https://github.com/Codsach/proofchain">ProofChain</a></b>
+&ensp;<img src="https://img.shields.io/badge/MCA%20Capstone-ff6b35?style=flat-square&labelColor=0c0d10" alt="MCA Capstone"/>
+<br/><br/>
 Blockchain-based digital forensic evidence platform with AI-powered tamper detection. Next.js + FastAPI backend, Polygon smart contracts for on-chain evidence anchoring, Gemini Vision for tamper scoring, and a full investigator → analyst verdict workflow with a public verification page.
-
-`Next.js` &ensp; `Python / FastAPI` &ensp; `Solidity` &ensp; `MongoDB` &ensp; `IPFS`
-
+<br/><br/>
+<img src="https://img.shields.io/badge/Next.js-1c1e26?style=flat-square" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Python%20%2F%20FastAPI-1c1e26?style=flat-square" alt="Python / FastAPI"/>
+<img src="https://img.shields.io/badge/Solidity-1c1e26?style=flat-square" alt="Solidity"/>
+<img src="https://img.shields.io/badge/MongoDB-1c1e26?style=flat-square" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/IPFS-1c1e26?style=flat-square" alt="IPFS"/>
+<br/><br/>
 </td>
-<td width="50%" valign="top">
-
-**[Codsach Student Hub](https://github.com/Codsach/codsach-student-hub)**
-
-Full-stack academic resource platform for university students — lab programs, notes, past papers, AI-assisted flows, and a GitHub-backed admin CMS. Deployed on Vercel with an active user base. `137+ commits`.
-
-`Next.js` &ensp; `TypeScript` &ensp; `Genkit` &ensp; `Firebase`
-
+<td width="50%" align="center" valign="top">
+<br/>
+<b><a href="https://github.com/Codsach/codsach-student-hub">Codsach Student Hub</a></b>
+<br/><br/>
+Full-stack academic resource platform for university students — lab programs, notes, past papers, AI-assisted flows, and a GitHub-backed admin CMS. Deployed on Vercel with an active user base. <code>137+ commits</code>.
+<br/><br/>
+<img src="https://img.shields.io/badge/Next.js-1c1e26?style=flat-square" alt="Next.js"/>
+<img src="https://img.shields.io/badge/TypeScript-1c1e26?style=flat-square" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Genkit-1c1e26?style=flat-square" alt="Genkit"/>
+<img src="https://img.shields.io/badge/Firebase-1c1e26?style=flat-square" alt="Firebase"/>
+<br/><br/>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-
 </tr>
 </table>
+</div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0d10,50:ff6b35,100:0c0d10&height=2" width="100%" alt=""/>
 
-### 〔 06 〕&ensp;GitHub Activity
+<h3 align="center">── 06 · ᴇᴅᴜᴄᴀᴛɪᴏɴ &amp; ᴄᴇʀᴛɪꜰɪᴄᴀᴛɪᴏɴꜱ ──</h3>
+
+<div align="center">
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<sub><code>EDUCATION</code></sub>
+<br/><br/>
+<b>Master of Computer Applications (MCA)</b>
+<br/>
+St. Philomena’s College (Autonomous), University of Mysore
+<br/>
+2024 – 2026 &ensp;·&ensp; CGPA 8.22
+<br/><br/>
+<b>Bachelor of Computer Applications (BCA)</b>
+<br/>
+JSS College of Arts, Commerce &amp; Science, University of Mysore
+<br/>
+2021 – 2024 &ensp;·&ensp; CGPA 7.68
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<sub><code>CERTIFICATIONS</code></sub>
+<br/><br/>
+<b>Introduction to Linux (LFS101)</b>
+<br/>
+The Linux Foundation
+<br/>
+Jul 2026
+<br/><br/>
+<b>Gen AI Master Certificate</b>
+<br/>
+Google Gen AI Academy, Cohort 3 · Hack2skill
+<br/>
+Sep 2026
+<br/><br/>
+</td>
+</tr>
+</table>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0d10,50:ff6b35,100:0c0d10&height=2" width="100%" alt=""/>
+
+<h3 align="center">── 07 · ɢɪᴛʜᴜʙ ᴀᴄᴛɪᴠɪᴛʏ ──</h3>
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Codsach&show_icons=true&theme=github_dark&hide_border=true&title_color=C8A96E&icon_color=8b7355&text_color=9a8a78&bg_color=0d0b09&ring_color=C8A96E"/>
-&ensp;
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codsach&layout=compact&theme=github_dark&hide_border=true&title_color=C8A96E&text_color=9a8a78&bg_color=0d0b09&langs_count=6"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Codsach&show_icons=true&hide_border=true&title_color=ff6b35&icon_color=ff6b35&text_color=f2efe8&bg_color=0c0d10&ring_color=ff6b35" alt="GitHub stats"/>&ensp;<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codsach&layout=compact&hide_border=true&title_color=ff6b35&text_color=f2efe8&bg_color=0c0d10&langs_count=6" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=Codsach&hide_border=true&background=0c0d10&ring=ff6b35&fire=ff6b35&currStreakLabel=ff6b35&currStreakNum=f2efe8&sideLabels=f2efe8&sideNums=f2efe8&dates=8a8f9c" alt="GitHub streak"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0d10,50:ff6b35,100:0c0d10&height=2" width="100%" alt=""/>
+
+<h3 align="center">── 08 · ᴄᴏɴɴᴇᴄᴛ ──</h3>
+
+<div align="center">
+
+<a href="https://sachinr.vercel.app"><img src="https://img.shields.io/badge/Portfolio%20%E2%80%94%20sachinr.vercel.app-ff6b35?style=for-the-badge&logo=vercel&logoColor=0c0d10&labelColor=0c0d10" alt="Portfolio"/></a>&ensp;<a href="https://linkedin.com/in/sachinr-dev"><img src="https://img.shields.io/badge/LinkedIn%20%E2%80%94%20Connect-f2efe8?style=for-the-badge&logo=linkedin&logoColor=0c0d10&labelColor=0c0d10" alt="LinkedIn"/></a>&ensp;<a href="mailto:rsachinsachi@gmail.com"><img src="https://img.shields.io/badge/Email%20%E2%80%94%20Say%20Hello-8a8f9c?style=for-the-badge&logo=gmail&logoColor=0c0d10&labelColor=0c0d10" alt="Email"/></a>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Codsach&theme=dark&hide_border=true&ring=C8A96E&fire=8b7355&currStreakLabel=C8A96E&background=0d0b09&sideNums=9a8a78&dates=6b5e4e&sideLabels=9a8a78&stroke=1a1612"/>
-
-</div>
-
----
-
-### 〔 07 〕&ensp;Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio%20—%20sachinr.vercel.app-C8A96E?style=for-the-badge&logo=vercel&logoColor=0d0b09&labelColor=1a1612)](https://sachinr.vercel.app)
-&ensp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn%20—%20Connect-8b7355?style=for-the-badge&logo=linkedin&logoColor=C8A96E&labelColor=1a1612)](https://linkedin.com/in/sachinr-dev)
-&ensp;
-[![Email](https://img.shields.io/badge/Email%20—%20Say%20Hello-6b5e4e?style=for-the-badge&logo=gmail&logoColor=C8A96E&labelColor=1a1612)](mailto:rsachinsachi@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12&height=90&section=footer&fontSize=12&fontColor=6b5e4e&text=Sachin%20R.%20%C2%B7%20Mysore%2C%20India%20%C2%B7%20Open%20to%20Work%20%C2%B7%202026&fontAlignY=65&descSize=0"/>
+<img src="./footer.svg" width="100%" alt="Sachin R. · Mysore, India · Open to Work · 2026"/>
 
 </div>
