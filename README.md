@@ -185,13 +185,13 @@ Full-stack academic resource platform for university students — lab programs, 
 <br/>
 St. Philomena’s College (Autonomous), University of Mysore
 <br/>
-2024 – 2026 &ensp;·&ensp; CGPA 8.22
+2024 – 2026 &ensp;·&ensp; 
 <br/><br/>
 <b>Bachelor of Computer Applications (BCA)</b>
 <br/>
 JSS College of Arts, Commerce &amp; Science, University of Mysore
 <br/>
-2021 – 2024 &ensp;·&ensp; CGPA 7.68
+2021 – 2024 &ensp;·&ensp; 
 <br/><br/>
 </td>
 <td width="50%" align="center" valign="top">
