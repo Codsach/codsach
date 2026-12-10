@@ -4,10 +4,12 @@
 
 <a href="https://github.com/Codsach/proofchain"><picture><source media="(max-width: 600px)" srcset="./assets/proofchain-m.svg"><img src="./assets/proofchain.svg" width="100%" alt="ProofChain, MCA capstone: blockchain-based forensic evidence platform with AI tamper detection"></picture></a>
 
+<p align="center"><a href="https://github.com/Codsach/proofchain"><b>Source Code</b></a></p>
+
 <a href="https://github.com/Codsach/codsach-student-hub"><picture><source media="(max-width: 600px)" srcset="./assets/hub-m.svg"><img src="./assets/hub.svg" width="100%" alt="Codsach Student Hub: academic resource platform for university students"></picture></a>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/edu-m.svg"><img src="./assets/edu.svg" width="100%" alt="MCA 2024-2026, BCA 2021-2024. Certifications: Linux LFS101, Gen AI Master Certificate"></picture>
+<p align="center"><a href="https://github.com/Codsach/codsach-student-hub"><b>Source Code</b></a></p>
 
-<a href="https://github.com/Codsach"><picture><source media="(max-width: 600px)" srcset="./assets/contrib-m.svg"><img src="./assets/contrib.svg" width="100%" alt="GitHub contributions in the last year"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="./assets/edu-m.svg"><img src="./assets/edu.svg" width="100%" alt="MCA 2024-2026, BCA 2021-2024. Certifications: Linux LFS101, Gen AI Master Certificate"></picture>
 
 <p align="center"><a href="https://sachinr.vercel.app"><img src="./assets/portfolio.svg" width="33%" alt="Portfolio"></a><a href="https://linkedin.com/in/sachinr-dev"><img src="./assets/linkedin.svg" width="33%" alt="LinkedIn"></a><a href="mailto:rsachinsachi@gmail.com"><img src="./assets/email.svg" width="33%" alt="Email"></a></p>
